@@ -1,0 +1,23 @@
+# Runtime output from the lab scripts
+logs/
+output/
+*.log
+*.zip
+*.tar.gz
+
+# Generated sign-in secrets. Never commit these.
+*password*.csv
+*secret*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+
+# Editors and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

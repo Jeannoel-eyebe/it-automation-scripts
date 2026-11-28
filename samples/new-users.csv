@@ -1,0 +1,5 @@
+FirstName,LastName,SamAccountName,Department,Title,ManagerSam,OU,Groups,Enabled,Email
+Amina,Diallo,amina.diallo,Clinical Support,Desktop Technician,j.okonkwo,"OU=Users,OU=Lab,DC=corp,DC=example,DC=local",VPN-Users;Helpdesk-Read,true,amina.diallo@corp.example.local
+Ben,Carter,ben.carter,Field Services,PC Technician,j.okonkwo,"OU=Users,OU=Lab,DC=corp,DC=example,DC=local",VPN-Users,true,
+Marie-Claire,Ngo,,Revenue Cycle,Service Desk Analyst,j.okonkwo,"OU=Users,OU=Lab,DC=corp,DC=example,DC=local",,true,
+Owen,Brooks,owen.brooks,Infrastructure,Systems Support,j.okonkwo,"OU=Users,OU=Lab,DC=corp,DC=example,DC=local",Server-Operators,false,owen.brooks@corp.example.local

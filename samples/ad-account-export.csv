@@ -1,0 +1,9 @@
+SamAccountName,Enabled,LastLogonDate,WhenCreated,PasswordLastSet,Department
+amina.diallo,true,2026-11-20,2024-02-01,2026-10-01,Clinical Support
+ben.carter,true,2025-06-01,2023-01-15,2025-06-01,Field Services
+chen.wei,true,,2024-03-01,2024-03-01,Revenue Cycle
+dana.okoye,false,2024-12-01,2022-08-01,2024-01-01,Infrastructure
+evan.brooks,true,2026-11-01,2026-10-15,2026-10-15,Clinical Support
+farah.singh,true,,2026-11-10,2026-11-10,Field Services
+gabriel.rossi,true,2026-08-01,2021-05-01,2024-08-01,Infrastructure
+hana.berg,true,2026-11-25,2022-01-01,,Clinical Support

@@ -1,0 +1,2 @@
+# Runtime dependencies: none.
+# The Python tools in python/helpdesk_tools use the Python standard library.

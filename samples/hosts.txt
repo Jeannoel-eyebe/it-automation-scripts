@@ -1,0 +1,5 @@
+# One host per line. Blank lines and lines starting with # are ignored.
+# Fictional lab controller. Uncomment it only if that name resolves in your lab.
+# dc1.corp.example.local
+127.0.0.1
+localhost
